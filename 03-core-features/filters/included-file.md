@@ -1,0 +1,1 @@
+This module demonstrates the building blocks used in all GitHub Actions workflows. Each example workflow is located in `.github/workflows/` and follows the naming pattern `03-core-features--<name>.yaml`
